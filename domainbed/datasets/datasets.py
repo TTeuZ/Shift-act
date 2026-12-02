@@ -218,7 +218,7 @@ class PACS(MultipleEnvironmentImageFolder):
     ENVIRONMENTS = ["A", "C", "P", "S"]
 
     def __init__(self, root):
-        self.dir = os.path.join(root, "PACS/")
+        self.dir = os.path.join(root, "pacs/pacs_data")
         super().__init__(self.dir)
 
 
@@ -237,7 +237,7 @@ class OfficeHome(MultipleEnvironmentImageFolder):
     ENVIRONMENTS = ["A", "C", "P", "R"]
 
     def __init__(self, root):
-        self.dir = os.path.join(root, "OfficeHomeDataset_10072016/")   #office_home/
+        self.dir = os.path.join(root, "office_home/")   #office_home/
         super().__init__(self.dir)
 
 
