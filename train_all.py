@@ -165,7 +165,7 @@ def main():
 
     if not args.test_envs:
         args.test_envs = [[te] for te in range(len(dataset))]
-        args.test_envs = [[3]]
+        # args.test_envs = [[3]]
     logger.info(f"Target test envs = {args.test_envs}")
 
     ###########################################################################
